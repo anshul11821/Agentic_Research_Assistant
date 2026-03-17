@@ -1,0 +1,14 @@
+cd ..  # make sure you're in agentic-research-assistant/
+```
+
+Then create the file:
+```
+venv/
+backend/.env
+__pycache__/
+*.pyc
+*.pyo
+node_modules/
+frontend/node_modules/
+frontend/dist/
+.DS_Store
